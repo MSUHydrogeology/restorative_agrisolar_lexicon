@@ -68,3 +68,7 @@ welcome by email too, or as issues or pull requests on
 [GitHub](https://github.com/MSUHydrogeology/restorative_agrisolar_lexicon). Especially useful: an archetype
 that recurs in your region and is missing here, a term that lands badly with the people who have
 to use it, or a citation you can trace further than we have.
+
+## Funding {#sec-funding}
+
+This lexicon is a product of *Growing Restorative Agroenergy Landscapes*, a Growing Convergence Research project of Michigan State University, Dartmouth College, Purdue University, and the University of Texas at Dallas. This material is based upon work supported by the U.S. National Science Foundation under Grant Nos. [2524054](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2524054), [2524055](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2524055), [2524056](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2524056), and [2524057](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2524057). Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of the National Science Foundation.
