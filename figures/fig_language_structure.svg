@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="912" height="578" viewBox="14 38 912 578" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="632" viewBox="14 38 912 632" role="img">
 <title>How the design language fits together</title>
-<desc>Top row: nine design pressures, drawn as the four-wedge disc from the pressures chapter, push on a bank of six levers. Three pressures push toward restoration, three push away, and three go either way. The levers are scale, siting, structure, management, ownership, and contracts, and each carries the color of the restorative work it can lead, scale included. Bottom row: what a lever setting produces. A position on the scale transect from A1 to A5, a position on the farming axis from S0 to S5, the lever that leads the restorative work, and the restorative functions, read as a footprint across Communities, Agriculture, Water, and Ecology that runs from causing harm at the center out to promoting benefit at the rim.</desc>
+<desc>Four panels. A: where a project sits, as a position on the scale transect, with A0, the rooftop, set apart at its origin ahead of A1 to A5, and a position on the farming axis from S0 to S5. B: a bank of six levers, scale, siting, structure, management, ownership, and contracts, each in the color of the restorative work it can lead. C: the nine design pressures, drawn as the four-wedge disc from the pressures chapter, three pushing toward restoration, three away, and three either way. D: what the lever settings produce: the lever that leads the restorative work, and the restorative functions, read as a footprint across Communities, Agriculture, Water, and Ecology that runs from causing harm at the center out to promoting benefit at the rim.</desc>
 <style>
 text{font-family:"Helvetica Neue",Helvetica,"Segoe UI",Arial,sans-serif}
 .eb{font-size:12.5px;font-weight:700;fill:#7a7973;letter-spacing:.07em}
@@ -11,29 +11,34 @@ text{font-family:"Helvetica Neue",Helvetica,"Segoe UI",Arial,sans-serif}
 .pl{font-size:12.5px;font-weight:600}
 .dm{font-size:12.5px;font-weight:700}
 </style>
-<defs><marker id="mt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#35887a"/></marker><marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#6f6d66"/></marker><marker id="ma" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#b5643a"/></marker><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1.5 L9,5 L0,8.5 z" fill="#c2beb4"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,1.5 L9,5 L0,8.5 z" fill="#a8a49a"/></marker></defs>
-<text class="eb" x="30" y="60">A · NINE DESIGN PRESSURES</text>
-<path d="M150,196 L90.9,125.5 A92,92 0 0 1 209.1,125.5 Z" fill="#eae8e3"/>
-<path d="M150,196 L209.1,125.5 A92,92 0 0 1 181.5,282.5 Z" fill="#d9e9e4"/>
-<path d="M150,196 L181.5,282.5 A92,92 0 0 1 118.5,282.5 Z" fill="#eae8e3"/>
-<path d="M150,196 L118.5,282.5 A92,92 0 0 1 90.9,125.5 Z" fill="#f6e2d7"/>
-<line x1="150" y1="196" x2="90.9" y2="125.5" stroke="#ffffff" stroke-width="2"/>
-<line x1="150" y1="196" x2="209.1" y2="125.5" stroke="#ffffff" stroke-width="2"/>
-<line x1="150" y1="196" x2="181.5" y2="282.5" stroke="#ffffff" stroke-width="2"/>
-<line x1="150" y1="196" x2="118.5" y2="282.5" stroke="#ffffff" stroke-width="2"/>
-<line x1="112.4" y1="92.6" x2="136.2" y2="158.0" stroke="#6f6d66" stroke-width="2.6" stroke-linecap="round" marker-end="url(#mg)"/>
-<line x1="187.6" y1="92.6" x2="163.8" y2="158.0" stroke="#6f6d66" stroke-width="2.6" stroke-linecap="round" marker-end="url(#mg)"/>
-<line x1="245.3" y1="141.0" x2="185.1" y2="175.8" stroke="#35887a" stroke-width="2.6" stroke-linecap="round" marker-end="url(#mt)"/>
-<line x1="258.3" y1="215.1" x2="189.9" y2="203.0" stroke="#35887a" stroke-width="2.6" stroke-linecap="round" marker-end="url(#mt)"/>
-<line x1="220.7" y1="280.3" x2="176.0" y2="227.0" stroke="#35887a" stroke-width="2.6" stroke-linecap="round" marker-end="url(#mt)"/>
-<line x1="150.0" y1="306.0" x2="150.0" y2="236.5" stroke="#6f6d66" stroke-width="2.6" stroke-linecap="round" marker-end="url(#mg)"/>
-<line x1="79.3" y1="280.3" x2="124.0" y2="227.0" stroke="#b5643a" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ma)"/>
-<line x1="41.7" y1="215.1" x2="110.1" y2="203.0" stroke="#b5643a" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ma)"/>
-<line x1="54.7" y1="141.0" x2="114.9" y2="175.8" stroke="#b5643a" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ma)"/>
-<circle cx="150" cy="196" r="24" fill="#ffffff" stroke="#c9c6bc" stroke-width="1"/>
-<text class="pl" x="150" y="84" text-anchor="middle" fill="#6f6d66">either way</text>
-<text class="pl" x="236" y="291" text-anchor="start" fill="#35887a"><tspan x="236">toward</tspan><tspan x="236" dy="15">restoration</tspan></text>
-<text class="pl" x="64" y="291" text-anchor="end" fill="#b5643a">away</text>
+<defs><marker id="mt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#35887a"/></marker><marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#6f6d66"/></marker><marker id="ma" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#b5643a"/></marker></defs>
+<text class="eb" x="30" y="60">A · SCALE AND FARMING POSITION</text>
+<text class="ot" x="30" y="118">scale transect position</text>
+<rect x="30" y="132" width="40" height="30" rx="5" fill="#e6e4dd" stroke="#c9c6bc" stroke-width="0.5"/>
+<text class="cd" x="50" y="152" text-anchor="middle">A0</text>
+<rect x="80" y="132" width="40" height="30" rx="5" fill="#EAF3DE" stroke="#c9c6bc" stroke-width="0.5"/>
+<text class="cd" x="100" y="152" text-anchor="middle">A1</text>
+<rect x="124.8" y="132" width="40" height="30" rx="5" fill="#DCEBC8" stroke="#c9c6bc" stroke-width="0.5"/>
+<text class="cd" x="144.8" y="152" text-anchor="middle">A2</text>
+<rect x="169.6" y="132" width="40" height="30" rx="5" fill="#C0DD97" stroke="#c9c6bc" stroke-width="0.5"/>
+<text class="cd" x="189.6" y="152" text-anchor="middle">A3</text>
+<rect x="214.4" y="132" width="40" height="30" rx="5" fill="#AED483" stroke="#c9c6bc" stroke-width="0.5"/>
+<text class="cd" x="234.4" y="152" text-anchor="middle">A4</text>
+<rect x="259.2" y="132" width="40" height="30" rx="5" fill="#97C459" stroke="#c9c6bc" stroke-width="0.5"/>
+<text class="cd" x="279.2" y="152" text-anchor="middle">A5</text>
+<text class="ot" x="30" y="222">farming axis position</text>
+<rect x="30.00" y="236" width="40.87" height="30" rx="5" fill="#6ba6d1" stroke="#c9c6bc" stroke-width="0.5"/>
+<text class="cd" x="50.43" y="256" text-anchor="middle">S0</text>
+<rect x="75.67" y="236" width="40.87" height="30" rx="5" fill="#7fb3d9" stroke="#c9c6bc" stroke-width="0.5"/>
+<text class="cd" x="96.10" y="256" text-anchor="middle">S1</text>
+<rect x="121.33" y="236" width="40.87" height="30" rx="5" fill="#bfdaec" stroke="#c9c6bc" stroke-width="0.5"/>
+<text class="cd" x="141.77" y="256" text-anchor="middle">S2</text>
+<rect x="167.00" y="236" width="40.87" height="30" rx="5" fill="#efeeea" stroke="#c9c6bc" stroke-width="0.5"/>
+<text class="cd" x="187.43" y="256" text-anchor="middle">S3</text>
+<rect x="212.67" y="236" width="40.87" height="30" rx="5" fill="#d9cbe6" stroke="#c9c6bc" stroke-width="0.5"/>
+<text class="cd" x="233.10" y="256" text-anchor="middle">S4</text>
+<rect x="258.33" y="236" width="40.87" height="30" rx="5" fill="#b69ed4" stroke="#c9c6bc" stroke-width="0.5"/>
+<text class="cd" x="278.77" y="256" text-anchor="middle">S5</text>
 <rect x="360" y="76" width="552" height="256" rx="12" fill="#faf9f6" stroke="#e2e0d8"/>
 <text class="eb" x="360" y="60">B · SIX DESIGN LEVERS</text>
 <rect x="402" y="110" width="8" height="190" rx="4" fill="#eceae3"/>
@@ -60,37 +65,29 @@ text{font-family:"Helvetica Neue",Helvetica,"Segoe UI",Arial,sans-serif}
 <rect x="862" y="196" width="8" height="104" rx="4" fill="#33506b" opacity="0.34"/>
 <rect x="854" y="188" width="24" height="16" rx="4" fill="#33506b"/>
 <text class="nm" x="866" y="322" text-anchor="middle">Contracts</text>
-<line x1="298" y1="150" x2="342" y2="150" stroke="#c2beb4" stroke-width="2.4" marker-end="url(#p)"/>
-<line x1="298" y1="196" x2="342" y2="196" stroke="#c2beb4" stroke-width="2.4" marker-end="url(#p)"/>
-<line x1="298" y1="242" x2="342" y2="242" stroke="#c2beb4" stroke-width="2.4" marker-end="url(#p)"/>
-<path d="M470,340 V362 H150 V384" fill="none" stroke="#a8a49a" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#o)"/>
-<text class="eb" x="30" y="406">C · SCALE AND FARMING POSITION</text>
+<text class="eb" x="30" y="406">C · NINE DESIGN PRESSURES</text>
+<path d="M150,542 L90.9,471.5 A92 92 0 0 1 209.1 471.5Z" fill="#eae8e3"/>
+<path d="M150,542 L209.1,471.5 A92 92 0 0 1 181.5 628.5Z" fill="#d9e9e4"/>
+<path d="M150,542 L181.5,628.5 A92 92 0 0 1 118.5 628.5Z" fill="#eae8e3"/>
+<path d="M150,542 L118.5,628.5 A92 92 0 0 1 90.9 471.5Z" fill="#f6e2d7"/>
+<line x1="150" y1="542" x2="90.9" y2="471.5" stroke="#ffffff" stroke-width="2"/>
+<line x1="150" y1="542" x2="209.1" y2="471.5" stroke="#ffffff" stroke-width="2"/>
+<line x1="150" y1="542" x2="181.5" y2="628.5" stroke="#ffffff" stroke-width="2"/>
+<line x1="150" y1="542" x2="118.5" y2="628.5" stroke="#ffffff" stroke-width="2"/>
+<line x1="112.4" y1="438.6" x2="136.2" y2="504" stroke="#6f6d66" stroke-width="2.6" stroke-linecap="round" marker-end="url(#mg)"/>
+<line x1="187.6" y1="438.6" x2="163.8" y2="504" stroke="#6f6d66" stroke-width="2.6" stroke-linecap="round" marker-end="url(#mg)"/>
+<line x1="245.3" y1="487" x2="185.1" y2="521.8" stroke="#35887a" stroke-width="2.6" stroke-linecap="round" marker-end="url(#mt)"/>
+<line x1="258.3" y1="561.1" x2="189.9" y2="549" stroke="#35887a" stroke-width="2.6" stroke-linecap="round" marker-end="url(#mt)"/>
+<line x1="220.7" y1="626.3" x2="176.0" y2="573" stroke="#35887a" stroke-width="2.6" stroke-linecap="round" marker-end="url(#mt)"/>
+<line x1="150.0" y1="652" x2="150.0" y2="582.5" stroke="#6f6d66" stroke-width="2.6" stroke-linecap="round" marker-end="url(#mg)"/>
+<line x1="79.3" y1="626.3" x2="124.0" y2="573" stroke="#b5643a" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ma)"/>
+<line x1="41.7" y1="561.1" x2="110.1" y2="549" stroke="#b5643a" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ma)"/>
+<line x1="54.7" y1="487" x2="114.9" y2="521.8" stroke="#b5643a" stroke-width="2.6" stroke-linecap="round" marker-end="url(#ma)"/>
+<circle cx="150" cy="542" r="24" fill="#ffffff" stroke="#c9c6bc" stroke-width="1"/>
+<text class="pl" x="150" y="430" text-anchor="middle" fill="#6f6d66">either way</text>
+<text class="pl" x="236" y="637" text-anchor="start" fill="#35887a"><tspan x="236">toward</tspan><tspan x="236" dy="15">restoration</tspan></text>
+<text class="pl" x="64" y="637" text-anchor="end" fill="#b5643a">away</text>
 <text class="eb" x="360" y="406">D · RESTORATIVE WORK, FUNCTIONS, AND OUTCOMES</text>
-<text class="ot" x="30" y="442">scale transect position</text>
-<rect x="30" y="456" width="42" height="30" rx="5" fill="#EAF3DE" stroke="#c9c6bc" stroke-width="0.5"/>
-<text class="cd" x="51.0" y="476" text-anchor="middle">A1</text>
-<rect x="76" y="456" width="42" height="30" rx="5" fill="#DCEBC8" stroke="#c9c6bc" stroke-width="0.5"/>
-<text class="cd" x="97.0" y="476" text-anchor="middle">A2</text>
-<rect x="122" y="456" width="42" height="30" rx="5" fill="#C0DD97" stroke="#c9c6bc" stroke-width="0.5"/>
-<text class="cd" x="143.0" y="476" text-anchor="middle">A3</text>
-<rect x="168" y="456" width="42" height="30" rx="5" fill="#AED483" stroke="#c9c6bc" stroke-width="0.5"/>
-<text class="cd" x="189.0" y="476" text-anchor="middle">A4</text>
-<rect x="214" y="456" width="42" height="30" rx="5" fill="#97C459" stroke="#c9c6bc" stroke-width="0.5"/>
-<text class="cd" x="235.0" y="476" text-anchor="middle">A5</text>
-<text class="ot" x="30" y="528">farming axis position</text>
-<rect x="30" y="542" width="42" height="30" rx="5" fill="#6ba6d1" stroke="#c9c6bc" stroke-width="0.5"/>
-<text class="cd" x="51.0" y="562" text-anchor="middle">S0</text>
-<rect x="76" y="542" width="42" height="30" rx="5" fill="#7fb3d9" stroke="#c9c6bc" stroke-width="0.5"/>
-<text class="cd" x="97.0" y="562" text-anchor="middle">S1</text>
-<rect x="122" y="542" width="42" height="30" rx="5" fill="#bfdaec" stroke="#c9c6bc" stroke-width="0.5"/>
-<text class="cd" x="143.0" y="562" text-anchor="middle">S2</text>
-<rect x="168" y="542" width="42" height="30" rx="5" fill="#efeeea" stroke="#c9c6bc" stroke-width="0.5"/>
-<text class="cd" x="189.0" y="562" text-anchor="middle">S3</text>
-<rect x="214" y="542" width="42" height="30" rx="5" fill="#d9cbe6" stroke="#c9c6bc" stroke-width="0.5"/>
-<text class="cd" x="235.0" y="562" text-anchor="middle">S4</text>
-<rect x="260" y="542" width="42" height="30" rx="5" fill="#b69ed4" stroke="#c9c6bc" stroke-width="0.5"/>
-<text class="cd" x="281.0" y="562" text-anchor="middle">S5</text>
-<line x1="306" y1="512" x2="340" y2="512" stroke="#a8a49a" stroke-width="2.4" marker-end="url(#o)"/>
 <text class="ot" x="360" y="442">restorative work, led by</text>
 <rect x="360" y="455" width="168" height="22" rx="5" fill="#5e7d3a"/>
 <text class="cw" x="444" y="470.5" text-anchor="middle">scale-led</text>

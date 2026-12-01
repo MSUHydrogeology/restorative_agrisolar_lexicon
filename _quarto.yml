@@ -24,10 +24,10 @@ book:
     - index.qmd
     - part: "Primer"
       chapters:
-        - chapters/design-levers.qmd
-        - chapters/design-pressures.qmd
         - chapters/scale-transect.qmd
         - chapters/farming-axis.qmd
+        - chapters/design-levers.qmd
+        - chapters/design-pressures.qmd
         - chapters/restorative-work.qmd
         - chapters/restorative-functions.qmd
         - chapters/archetypal-forms.qmd

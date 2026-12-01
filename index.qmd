@@ -35,18 +35,18 @@ The lexicon comes in two parts. **Part I, the primer, is meant to be read straig
 
 | | The question | The chapter that answers it |
 |---|:--|:--|
-| **1** | What choices do designers have for shaping the array? | [Design Levers](chapters/design-levers.qmd): six kinds of choice |
-| **2** | What forces push on the array's design? | [Design Pressures](chapters/design-pressures.qmd): nine forces |
-| **3** | How large is the array? | [The Scale Transect](chapters/scale-transect.qmd): five size zones, A1 to A5 |
-| **4** | What happens to farming on the ground the array takes? | [The Farming Axis](chapters/farming-axis.qmd): six positions, S0 to S5 |
+| **1** | How large is the array? | [The Scale Transect](chapters/scale-transect.qmd): five size zones, A1 to A5 |
+| **2** | What happens to farming on the ground the array takes? | [The Farming Axis](chapters/farming-axis.qmd): six positions, S0 to S5 |
+| **3** | What choices do designers have for shaping the array? | [Design Levers](chapters/design-levers.qmd): six kinds of choice |
+| **4** | What forces push on the array's design? | [Design Pressures](chapters/design-pressures.qmd): nine forces |
 | **5** | Which choices do the restorative work? | [Restorative Work](chapters/restorative-work.qmd): six leads, one per lever |
 | **6** | How does the array affect the landscape? | [Restorative Functions](chapters/restorative-functions.qmd): four functions, eight outcomes |
 | **7** | What does the practice look like on real ground? | [Archetypal Forms](chapters/archetypal-forms.qmd): thirteen recurring designs |
 : The seven questions of the primer, and the chapter that answers each. {#tbl-questions}
 
-The schemes fit together in one direction. The six [design levers](chapters/design-levers.qmd) are the choices designers have for shaping an array, and nine [design pressures](chapters/design-pressures.qmd) push on how each one gets set. Design levers do both design work, setting the form of the array, and restorative work, setting its impact. Once the levers are set, any project can be described three ways: how big it is, what happened to the farming on its ground, and which lever leads its restorative work. Those settings decide how the array affects the landscape around it, through its [restorative functions](chapters/restorative-functions.qmd). The designs that keep turning up on real ground are the [archetypes](chapters/archetypal-forms.qmd).
+The primer starts with the two plainest facts about a project: how big it is, on the [scale transect](chapters/scale-transect.qmd), and what happened to the farming on its ground, on the [farming axis](chapters/farming-axis.qmd). Then it asks how the project got that way. The six [design levers](chapters/design-levers.qmd) are the choices designers have for shaping an array, and nine [design pressures](chapters/design-pressures.qmd) push on how each one gets set. Design levers do both design work, setting the form of the array, and restorative work, setting its impact. The lever that leads a project's restorative work is the third part of its description. Those settings decide how the array affects the landscape around it, through its [restorative functions](chapters/restorative-functions.qmd). The designs that keep turning up on real ground are the [archetypes](chapters/archetypal-forms.qmd).
 
-![How the pieces fit. **Top row:** the nine design pressures, grouped by which way they push, acting on the six levers. Each lever is colored by the [restorative work](chapters/restorative-work.qmd) it can lead. **Bottom row:** what a set of choices produces: a place on the scale transect and on the farming axis, the lever that leads the restorative work, and a footprint across the four kinds of outcome.](figures/fig_language_structure.svg){#fig-language-structure}
+![How the pieces fit. **A:** where a project sits, on the scale transect and on the farming axis. A0, the rooftop, sits apart at the transect's origin. **B:** the six levers that put it there, each colored by the [restorative work](chapters/restorative-work.qmd) it can lead. **C:** the nine design pressures, grouped by which way they push, acting on the levers. **D:** what the settings produce: the lever that leads the restorative work, and a footprint across the four kinds of outcome.](figures/fig_language_structure.svg){#fig-language-structure}
 
 
 ::: {#sec-aim-not-dimensions}

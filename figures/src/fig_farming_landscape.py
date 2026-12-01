@@ -1,7 +1,7 @@
 """Block diagrams of farm landscapes with arrays placed by farming-axis position.
 
 Generates three figures, one per region, from the same drawing engine:
-  midwest  figures/fig_farming_landscape.svg       (Figure 4.2, rolling corn and soybean ground)
+  midwest  figures/fig_farming_landscape.svg       (the Farming Axis landscapes, rolling corn and soybean ground)
   west     figures/fig_farming_landscape_west.svg  (an irrigated valley below dry foothills)
   east     figures/fig_farming_landscape_east.svg  (a dairy valley with hedgerows and woods)
 Edit here and rerun with `python3 figures/src/fig_farming_landscape.py [region ...]`

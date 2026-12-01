@@ -1,6 +1,6 @@
 # The Scale Transect {#sec-transect}
 
-Somebody chose five megawatts rather than eighty. It was decided early, on grounds of [interconnection](terminology.qmd#term-interconnection) and capital, probably before anyone walked the ground, and it set the limits on every choice the design had left. That decision is **scale**, the first of the six levers. It is how large the array is, and so how much ground it takes, and it is the lever most often mistaken for a fact about a site rather than something a person decided.
+Somebody chose five megawatts rather than eighty. It was decided early, on grounds of [interconnection](terminology.qmd#term-interconnection) and capital, probably before anyone walked the ground, and it set the limits on every choice the design had left. That decision is **scale**, the first of the six choices this lexicon calls [design levers](design-levers.qmd), which Chapter 3 sets out. It is how large the array is, and so how much ground it takes, and it is the lever most often mistaken for a fact about a site rather than something a person decided.
 
 Scale gets a chapter because so much changes along with it. As projects get bigger, a lot shifts at once:
 
