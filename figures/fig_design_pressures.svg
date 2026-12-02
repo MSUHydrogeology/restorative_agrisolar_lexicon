@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="562" viewBox="0 36 760 562" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="606" height="562" viewBox="77 36 606 562" role="img">
 <title>Nine design pressures converging on one site, grouped by which way they push on restoration</title>
 <desc>Nine design pressures drawn as arrows converging on a central disc labeled one site's resolution. The disc is divided into four wedges. A teal wedge on the right holds the three pressures that push toward restoration: community acceptance and benefit, restorative goals, and end-of-life responsibility. A terracotta wedge on the left holds the three that push away: energy yield, cost and financing, and operations and maintenance. Two gray wedges hold the three that go both ways: agricultural production and grid and market demands at the top, and policy and permission alone at the bottom. Because gray sits at both boundaries between the colored wedges, the toward and away groups never touch. Arrows are evenly spaced forty degrees apart and all the same length; the figure claims a direction, not a magnitude.</desc>
 <style>
@@ -33,9 +33,9 @@ text{font-family:"Helvetica Neue",Helvetica,"Segoe UI",Arial,sans-serif}
 
 <!-- toward: right -->
 <line x1="546.3" y1="204" x2="432" y2="270" stroke="#35887a" stroke-width="2.6" marker-end="url(#Wt)"/>
-<text class="nm" x="575" y="178" text-anchor="start">Community acceptance</text><text class="nm" x="575" y="193" text-anchor="start">and benefit</text>
+<text class="nm" x="575" y="170" text-anchor="start">Community</text><text class="nm" x="575" y="185" text-anchor="start">acceptance</text><text class="nm" x="575" y="200" text-anchor="start">and benefit</text>
 <line x1="569.1" y1="333.3" x2="439.1" y2="310.4" stroke="#35887a" stroke-width="2.6" marker-end="url(#Wt)"/>
-<text class="nm" x="605" y="344" text-anchor="start">Restorative goals</text>
+<text class="nm" x="600" y="337" text-anchor="start">Restorative</text><text class="nm" x="600" y="352" text-anchor="start">goals</text>
 <line x1="503.4" y1="447.1" x2="418.6" y2="346" stroke="#35887a" stroke-width="2.6" marker-end="url(#Wt)"/>
 <text class="nm" x="529" y="472" text-anchor="start">End-of-life</text><text class="nm" x="529" y="487" text-anchor="start">responsibility</text>
 
@@ -47,7 +47,7 @@ text{font-family:"Helvetica Neue",Helvetica,"Segoe UI",Arial,sans-serif}
 <line x1="256.6" y1="447.1" x2="341.4" y2="346" stroke="#b5643a" stroke-width="2.6" marker-end="url(#Wa)"/>
 <text class="nm" x="231" y="472" text-anchor="end">Operations and</text><text class="nm" x="231" y="487" text-anchor="end">maintenance</text>
 <line x1="190.9" y1="333.3" x2="320.9" y2="310.4" stroke="#b5643a" stroke-width="2.6" marker-end="url(#Wa)"/>
-<text class="nm" x="155" y="344" text-anchor="end">Cost and financing</text>
+<text class="nm" x="160" y="337" text-anchor="end">Cost and</text><text class="nm" x="160" y="352" text-anchor="end">financing</text>
 <line x1="213.7" y1="204" x2="328" y2="270" stroke="#b5643a" stroke-width="2.6" marker-end="url(#Wa)"/>
 <text class="nm" x="185" y="184" text-anchor="end">Energy yield</text>
 
