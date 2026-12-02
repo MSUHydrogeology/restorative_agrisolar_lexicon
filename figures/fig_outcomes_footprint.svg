@@ -1,12 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="571" height="446" viewBox="141 77 571 446" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="571" height="446" viewBox="141 77 571 446" role="img">
 <title>The outcomes footprint: a project read across four domains and eight outcomes</title>
 <desc>A radial plot with four domains, one for each restorative function, and two outcomes inside each. Communities carries financial security and livability. Agriculture carries food production and soil quality. Water carries quantity and quality. Ecology carries diversity and connectivity. Every spoke runs from causing harm at the center, through a dashed ring where the domain is left no worse than it was found, out to promoting benefit at the rim, so a bigger footprint is a better project. The ring marks where the sign changes rather than a standard a project is expected to clear. The shaded polygon is a worked example rather than a measurement. The shape is a hypothetical example, not a measurement.</desc>
 <style>
 text{font-family:"Helvetica Neue",Helvetica,"Segoe UI",Arial,sans-serif}
 .dm{font-size:17px;font-weight:700;letter-spacing:.03em}
 .ax{font-size:14.5px;fill:#5f5e5a}
-.rg{font-size:13px;fill:#8a8880}
+.rg{font-size:13px;fill:#8a8880;letter-spacing:.02em}
 </style>
+<defs>
+<path id="arc-harm" d="M363.7,331.3 A56.5,56.5 0 0 0 436.3,331.3" fill="none"/>
+<path id="arc-noworse" d="M323.2,379.5 A119.5,119.5 0 0 0 476.8,379.5" fill="none"/>
+<path id="arc-benefit" d="M275.6,436.2 A193.5,193.5 0 0 0 524.4,436.2" fill="none"/>
+</defs>
 <path d="M400,288 L400.0,92.0 A196,196 0 0 1 596.0,288.0 Z" fill="#2f7f70" fill-opacity="0.07"/>
 <line x1="400" y1="288" x2="400.0" y2="92.0" stroke="#ffffff" stroke-width="2.5"/>
 <path d="M400,288 L596.0,288.0 A196,196 0 0 1 400.0,484.0 Z" fill="#a8894f" fill-opacity="0.07"/>
@@ -48,8 +53,8 @@ text{font-family:"Helvetica Neue",Helvetica,"Segoe UI",Arial,sans-serif}
 <text class="dm" x="250" y="450" text-anchor="end" fill="#4f86a8">Water</text>
 <text class="dm" x="250" y="138" text-anchor="end" fill="#639922">Ecology</text>
 <circle cx="400" cy="288" r="5" fill="#6f6d66"/>
-<text class="rg" x="408" y="278">harm</text>
-<text class="rg" x="530" y="278">no worse</text>
-<text class="rg" x="604" y="278">benefit</text>
+<text class="rg"><textPath href="#arc-harm" xlink:href="#arc-harm" startOffset="50%" text-anchor="middle">harm</textPath></text>
+<text class="rg"><textPath href="#arc-noworse" xlink:href="#arc-noworse" startOffset="50%" text-anchor="middle">no worse</textPath></text>
+<text class="rg"><textPath href="#arc-benefit" xlink:href="#arc-benefit" startOffset="50%" text-anchor="middle">benefit</textPath></text>
 <text x="704" y="512" fill="#7a7973" font-size="13.5" font-style="italic" text-anchor="end">hypothetical example</text>
 </svg>
